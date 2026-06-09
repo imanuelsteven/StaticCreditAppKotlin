@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">CreditAppDemo</string>
+
+    <string name="login_title">FIFGROUP LOAN APPLICATION</string>
+    <string name="prompt_username">Username</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_login">LOGIN</string>
+    <string name="action_submit_data">Submit</string>
+    <string name="verifikasi_desc">"Demo: tombol ‘Periksa’ mensimulasikan pemeriksaan OCR &amp; keaslian dokumen."</string>
+    <string name="add_loan">Add Loan</string>
+
+
+    <string-array name="tujuan_pinjaman_array">
+        <item>Pilih tujuan pinjaman</item>
+        <item>Modal usaha</item>
+        <item>Pendidikan</item>
+        <item>Renovasi rumah</item>
+        <item>Pembelian kendaraan</item>
+        <item>Kebutuhan konsumtif</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <string-array name="riwayat_pembayaran_kredit_array">
+        <item>Pilih riwayat pembayaran kredit</item>
+        <item>Lancar</item>
+        <item>Pernah terlambat 1-30 hari</item>
+        <item>Pernah terlambat 31-60 hari</item>
+        <item>Pernah terlambat lebih dari 60 hari</item>
+        <item>Belum pernah memiliki kredit</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

@@ -3,21 +3,60 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/step1Fragment">
+    app:startDestination="@id/loginFragment">
 
     <fragment
-        android:id="@+id/step1Fragment"
-        android:name="com.blas.creditappdemo.ui.form.view.Step1Fragment"
-        android:label="Step 1"
-        tools:layout="@layout/fragment_step1">
+        android:id="@+id/loginFragment"
+        android:name="com.blas.creditappdemo.ui.form.view.Login"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+
         <action
-            android:id="@+id/action_step1_to_step2"
-            app:destination="@id/step2Fragment" />
+            android:id="@+id/action_login_to_form"
+            app:destination="@id/formCreditFragment" />
+
     </fragment>
 
     <fragment
-        android:id="@+id/step2Fragment"
-        android:name="com.blas.creditappdemo.ui.form.view.Step2Fragment"
-        android:label="Step 2"
-        tools:layout="@layout/fragment_step2" />
+        android:id="@+id/formCreditFragment"
+        android:name="com.blas.creditappdemo.ui.form.view.FormCredit"
+        android:label="Form Kredit"
+        tools:layout="@layout/fragment_form_credit">
+
+        <action
+            android:id="@+id/action_to_verifikasi_dokumen"
+            app:destination="@id/fragmentVerifikasiDokumen" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmentVerifikasiDokumen"
+        android:name="com.blas.creditappdemo.ui.form.view.VerifikasiDokumen"
+        android:label="Verifikasi Dokumen"
+        tools:layout="@layout/fragment_verifikasi_dokumen">
+
+        <action
+            android:id="@+id/action_verifikasi_to_hasil_scoring"
+            app:destination="@id/hasilScoringFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/hasilScoringFragment"
+        android:name="com.blas.creditappdemo.ui.form.view.HasilScoring"
+        android:label="Hasil Scoring"
+        tools:layout="@layout/hasil_scoring">
+
+        <action
+            android:id="@+id/action_hasil_scoring_to_terima_credit"
+            app:destination="@id/terimaCreditFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/terimaCreditFragment"
+        android:name="com.blas.creditappdemo.ui.form.view.TerimaCredit"
+        android:label="Terima Credit"
+        tools:layout="@layout/terima_credit" />
+
 </navigation>
